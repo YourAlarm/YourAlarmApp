@@ -1,0 +1,463 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Your Alarm</string>
+    <string name="alarms_title">Alarms</string>
+    <string name="add_alarm">Add alarm</string>
+    <string name="one_time_alarm">One-time alarm</string>
+    <string name="recurring_alarm">Weekly alarm</string>
+    <string name="custom_schedule_alarm">Custom schedule</string>
+    <string name="custom_schedule_days">Number of days (1–28)</string>
+    <string name="custom_schedule_label">Days</string>
+    <string name="custom_schedule_start_date">Start date</string>
+    <string name="day_n">Day %d</string>
+    <string name="day_range">Day %1$d-%2$d</string>
+    <string name="edit_alarm">Edit alarm</string>
+    <string name="edit_alarm_name">Edit alarm name</string>
+    <string name="abort_edit_alarm_name">Abort editing alarm name</string>
+    <string name="alarm_name">Name</string>
+    <string name="default_alarm_name">Alarm</string>
+    <string name="default_alarm_name_format">Alarm %d</string>
+    <string name="error_name_required">Alarm name is required</string>
+    <string name="error_custom_schedule_days_required">Number of days is required</string>
+    <string name="error_custom_schedule_days_invalid">Number of days must be between 1 and 28</string>
+    <string name="error_positive_number_required">Please enter a positive number</string>
+    <string name="days_of_week">Days of week</string>
+    <string name="alarm_date">Date</string>
+    <string name="mon">Mon</string>
+    <string name="tue">Tue</string>
+    <string name="wed">Wed</string>
+    <string name="thu">Thu</string>
+    <string name="fri">Fri</string>
+    <string name="sat">Sat</string>
+    <string name="sun">Sun</string>
+    <string-array name="week_days_short">
+        <item>Mon</item>
+        <item>Tue</item>
+        <item>Wed</item>
+        <item>Thu</item>
+        <item>Fri</item>
+        <item>Sat</item>
+        <item>Sun</item>
+    </string-array>
+    <string name="holiday_options">Holiday options</string>
+    <string name="skip_holidays">Skip public holidays</string>
+    <string name="skip_school_holidays">Skip school holidays</string>
+    <string name="holiday_country">Country</string>
+    <string name="holiday_region">Region</string>
+    <string name="holiday_region_all">All regions</string>
+    <string name="alarm_sound">Alarm sound</string>
+    <string name="play_alarm_sound">Play alarm sound</string>
+    <string name="default_sound">Default alarm sound</string>
+    <string name="reset_to_default">Reset to default</string>
+    <string name="pick_audio">Pick audio</string>
+    <string name="play_preview">Play preview</string>
+    <string name="stop_preview">Stop preview</string>
+    <string name="pick_sound_file">Choose file/playlist</string>
+    <string name="pick_folder">Pick folder</string>
+    <string name="shuffle_audio">Shuffle audio (pick random file)</string>
+    <string name="set_sound_url">Enter URL</string>
+    <string name="folder_contains_no_audio">Selected folder contains no audio files</string>
+    <string name="sound_url_hint">URL</string>
+    <string name="invalid_sound_url">Please enter a valid URL</string>
+    <string name="snooze_minutes_hint">Snooze duration (minutes)</string>
+    <string name="invalid_snooze_time">Please enter a positive number</string>
+    <string name="alarm_time">Time</string>
+    <string name="alarm_plan">Alarm plan</string>
+    <string name="same_time_every_day">Every day at the same time</string>
+    <string name="same_time_every_day_info">Long press a day to set time</string>
+    <string name="one_time_alarm_in_past_confirm_title">Save alarm in the past?</string>
+    <string name="one_time_alarm_in_past_confirm_message">The alarm time has already passed. Do you still want to save it?</string>
+    <string name="one_time_alarm_in_past_cannot_enable">Cannot enable one-time alarm in the past</string>
+    <string name="time_cannot_be_in_past">Cannot set alarm time in the past</string>
+    <string name="day_with_time">%1$s\n%2$s</string>
+    <string name="save_alarm">Save alarm</string>
+    <string name="alarm_saved">\"%1$s\" saved</string>
+    <string name="alarm_ring_in">\"%1$s\" will ring in %2$s</string>
+    <string name="alarm_ring_tomorrow">\"%1$s\" will ring tomorrow at %2$s</string>
+    <string name="alarm_ring_on">\"%1$s\" will ring on %2$s at %3$s</string>
+    <string name="alarm_enabled">\"%1$s\" enabled</string>
+    <string name="alarm_disabled">\"%1$s\" disabled</string>
+    <plurals name="hours_remaining">
+        <item quantity="one">%d hour</item>
+        <item quantity="other">%d hours</item>
+    </plurals>
+    <plurals name="minutes_remaining">
+        <item quantity="one">%d minute</item>
+        <item quantity="other">%d minutes</item>
+    </plurals>
+    <plurals name="seconds_remaining">
+        <item quantity="one">%d second</item>
+        <item quantity="other">%d seconds</item>
+    </plurals>
+    <string name="alarm_saved_for">Alarm saved for %1$s, %2$s</string>
+    <string name="alarm_saved_next">Alarm saved - next event: %1$s, %2$s</string>
+    <string name="no_alarms">No alarms set.\nTap + to add one.</string>
+    <string name="no_days">No day selected</string>
+    <string name="custom_schedule_summary">%1$d-day cycle: %2$s</string>
+    <string name="every_day_custom_format">Every day (%1$d-day cycle)</string>
+    <string name="select_at_least_one_day">Please select at least one day</string>
+    <string name="holiday_region_missing">Please select a location for skipping holidays</string>
+    <string name="school_holiday_region_missing">Please select a location for skipping school holidays</string>
+    <string name="color_section_title">Color</string>
+    <string name="alarm_color_picker_label">Alarm color</string>
+    <string name="remove_color">Remove color</string>
+    <string name="no_color">None</string>
+    <string name="select_location"><i>Select…</i></string>
+    <string name="alarm_ringing">Your Alarm is ringing!</string>
+    <string name="dismiss">Dismiss</string>
+    <string name="snooze">Snooze</string>
+    <string name="snoozing">Snoozing</string>
+    <plurals name="snooze_minutes_label">
+        <item quantity="one">Snooze %d minute</item>
+        <item quantity="other">Snooze %d minutes</item>
+    </plurals>
+    <string name="upcoming_events">Events</string>
+    <string name="overridden">Changed</string>
+    <string name="disabled_event">Disabled</string>
+    <string name="paused_event">Paused</string>
+    <string name="disabled_and_changed_event">%1$s • %2$s</string>
+    <string name="enable">Enable</string>
+    <string name="disable">Disable</string>
+    <string name="skip">Skip</string>
+    <string name="change_time">Change time</string>
+    <plurals name="showing_next_n_events">
+        <item quantity="one">Next event</item>
+        <item quantity="other">Next %1$d events</item>
+    </plurals>
+    <plurals name="showing_n_events_next_m_months">
+        <item quantity="one">%1$d event for the next %2$d months</item>
+        <item quantity="other">%1$d events for the next %2$d months</item>
+    </plurals>
+    <plurals name="showing_n_events_next_month">
+        <item quantity="one">%1$d event for the next month</item>
+        <item quantity="other">%1$d events for the next month</item>
+    </plurals>
+    <plurals name="no_events_n_months">
+        <item quantity="one">No events in the next %1$d month</item>
+        <item quantity="other">No events in the next %1$d months</item>
+    </plurals>
+    <string name="no_events_one_month">No events in the next month</string>
+    <string name="no_upcoming_events">No upcoming events</string>
+    <string name="next_alarm_countdown">Countdown until next alarm</string>
+    <string name="next_alarm_time">Date and time of next alarm</string>
+    <string name="widget_countdown">Countdown</string>
+    <string name="widget_time">Time</string>
+    <string name="today">today</string>
+    <string name="tomorrow">tomorrow</string>
+    <string name="no_alarm_set">No alarm set</string>
+    <string name="alarm_channel_name">Alarm</string>
+    <string name="alarm_channel_description">Notifications for ringing alarms</string>
+    <string name="ringtone_volume">Volume (%d%%)</string>
+    <string name="fade_in_sound">Fade-in alarm sound</string>
+    <string name="fade_in_hint">Fade-in (seconds)</string>
+    <string name="max_ring_duration_enabled">Limit maximum ring duration</string>
+    <string name="max_ring_duration_hint">Maximum ring duration (minutes)</string>
+    <string name="invalid_max_ring_duration">Please enter a positive number of minutes</string>
+    <string name="log_viewer_title">Log</string>
+    <string name="log_share">Share log</string>
+    <string name="log_empty">No entries yet.</string>
+    <string name="log_share_subject">Your Alarm log</string>
+    <string name="notification_permission_required">Notification permission is required for alarms</string>
+    <string name="exact_alarm_permission_warning_title">Exact alarm permission missing</string>
+    <string name="exact_alarm_permission_warning_message">The app requires permission to schedule exact alarms so your alarms can ring reliably on time. Please grant the exact alarm permission in System Settings.</string>
+    <string name="grant_permission">Grant permission</string>
+    <string name="unsaved_changes_title">Unsaved changes</string>
+    <string name="unsaved_changes_message">Apply changes before leaving?</string>
+    <string name="apply_changes">Apply</string>
+    <string name="discard_changes">Discard</string>
+    <string name="bridge_day_check_opt_in">Notify about alarms on bridge-days</string>
+    <string name="bridge_day_reminder_time">Reminder time the day before</string>
+    <string name="bridge_day_notification_title">Alarm for bridge day?</string>
+    <string name="bridge_day_notification_message">Tomorrow \"%1$s\" rings at %2$s. Is this alarm needed?</string>
+    <string name="bridge_day_disable_tomorrow_action">Disable for tomorrow</string>
+    <string name="bridge_day_default_alarm_name">Unnamed alarm</string>
+
+    <!-- Pause alarm -->
+    <string name="action_pause">Pause</string>
+    <string name="action_unpause">Unpause</string>
+    <string name="pause_dialog_title">Pause alarm</string>
+    <string name="pause_from">From</string>
+    <string name="pause_to">To</string>
+    <string name="unpause_confirm_title">Unpause alarm</string>
+    <string name="paused_until">Paused until %1$s</string>
+    <string name="paused_from_to">Paused from %1$s to %2$s</string>
+
+    <string name="pauses">Pauses</string>
+    <string name="add_pause">Add pause</string>
+    <string name="edit_pause">Edit pause</string>
+    <string name="no_pauses_configured">No pauses configured</string>
+    <string name="delete_pause_confirm_title">Delete pause?</string>
+    <string name="delete_pause_confirm_message">Are you sure you want to delete this pause?</string>
+    <string name="select_alarms">Select alarms</string>
+    <string name="please_select_alarms">Please select at least one alarm</string>
+    <string name="select_date_range">Select date range</string>
+    <string name="please_select_date_range">Please select date range</string>
+    <string name="all_recurring_alarms">All recurring alarms</string>
+    <string name="recurring_alarms_only">(Recurring alarms only)</string>
+
+    <!-- Delete alarm -->
+    <string name="delete_alarm">Delete alarm</string>
+    <string name="delete_alarm_confirm_title">Delete alarm</string>
+    <string name="delete_alarm_confirm_message">Are you sure you want to delete this alarm?</string>
+    <string name="delete">Delete</string>
+
+    <!-- Vibration -->
+    <string name="vibration">Vibration</string>
+    <string name="vibrate_when_alarm">Vibrate when alarm rings</string>
+    <string name="fade_in_vibration">Fade-in vibration</string>
+    <string name="snooze_enabled">Allow snoozing</string>
+    <string name="limit_snooze_count">Limit number of snoozes</string>
+    <string name="max_snooze_count_hint">Maximum snoozes</string>
+
+    <!-- Gesture settings -->
+    <string name="gesture_settings">Gesture controls</string>
+    <string name="shake_gesture">Shake gesture</string>
+    <string name="shake_count_hint">Shake count</string>
+    <string name="flip_gesture">Flip gesture</string>
+    <string name="gesture_action_label">Action</string>
+    <string name="gesture_action_dismiss">Dismiss</string>
+    <string name="gesture_action_snooze">Snooze</string>
+    <string-array name="gesture_actions">
+        <item>Dismiss</item>
+        <item>Snooze</item>
+    </string-array>
+    <!-- Settings -->
+    <string name="regions">Regions</string>
+    <string name="settings">Settings</string>
+    <string name="theme_setting_title">Appearance</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="alarm_list_view_title">Alarm list view</string>
+    <string name="alarm_sort_order_subtitle">Sort order</string>
+    <string name="event_count_limit_subtitle">Event count limit</string>
+    <string name="edit_alarm_view_title">Edit alarm view</string>
+    <string name="sort_by_next_event">By Next Event</string>
+    <string name="sort_by_name">By Name</string>
+    <string name="show_disabled_alarms_last">Show disabled alarms last</string>
+    <string name="show_snoozing">Show snoozing options</string>
+    <string name="show_snoozing_desc">When disabled, snooze settings are hidden in the alarm creator. Disabling this disables snoozing for existing alarms.</string>
+    <string name="show_gesture_controls">Show gesture options</string>
+    <string name="show_gesture_controls_desc">When disabled, gesture control settings are hidden in the alarm creator. Disabling this disables gestures for existing alarms.</string>
+    <string name="show_vibration_options">Show vibration options</string>
+    <string name="show_vibration_options_desc">When disabled, vibration options are hidden in the alarm creator. Disabling this disables vibration for existing alarms.</string>
+    <string name="holiday_locations">Holiday locations</string>
+    <string name="holiday_locations_desc">Manage the list of available countries and regions for holiday-based alarm skipping.</string>
+    <string name="add_location">Add location</string>
+    <string name="no_locations_configured">No holiday locations configured</string>
+    <string name="add_location_title">Add holiday location</string>
+    <string name="select_country">Select country</string>
+    <string name="select_region">Select region</string>
+    <string name="regions_not_supported">Regions not supported for this country</string>
+    <string name="location_already_exists">Location already exists</string>
+    <string name="disable_snooze_confirm_title">Disable snoozing?</string>
+    <string name="disable_snooze_confirm_message">There are alarms with snoozing enabled. Do you want to disable snoozing for all of them?</string>
+    <string name="disable_gestures_confirm_title">Disable gestures?</string>
+    <string name="disable_gestures_confirm_message">There are alarms with gesture controls enabled. Do you want to disable gestures for all of them?</string>
+    <string name="disable_vibration_confirm_title">Disable vibration?</string>
+    <string name="disable_vibration_confirm_message">There are alarms with vibration enabled. Do you want to disable vibration for all of them?</string>
+    <string name="disable_notifications_confirm_title">Disable pre-alarm notifications?</string>
+    <string name="disable_notifications_confirm_message">There are alarms with pre-alarm notifications enabled. Do you want to disable pre-alarm notifications for all of them?</string>
+    <string name="delete_location_confirm_title">Delete location?</string>
+    <string name="delete_location_confirm_message">The location \"%1$s\" is currently used by some alarms. Are you sure you want to delete it?</string>
+    <string name="abort">Abort</string>
+    <string name="error_loading_countries">Failed to load countries. Please check your internet connection.</string>
+    <string name="error_loading_holidays">Failed to load holiday data. Please check your internet connection.</string>
+    <string name="refresh_region_data">Refresh region data</string>
+    <string name="refreshing">Refreshing…</string>
+    <string name="data_refreshed">Data refreshed</string>
+    <string name="supports_holidays">Public holidays</string>
+    <string name="supports_school_holidays">School holidays</string>
+    <string name="preview_holidays">Preview holidays</string>
+    <string name="preview_school_holidays">Preview school holidays</string>
+    <string name="holiday_preview_title">Holiday preview (%1$d)</string>
+    <string name="no_holidays_found">No holidays found</string>
+    <string name="save_settings">Save settings</string>
+    <string name="settings_saved">Settings saved</string>
+
+    <string name="upcoming_events_limit_title">Upcoming Events View</string>
+    <string name="show_paused_events">Show paused events</string>
+    <string name="limit_months">By Months</string>
+    <string name="limit_count">By Count</string>
+    <string name="upcoming_limit_value_hint">Cutoff</string>
+
+    <!-- Notification Settings -->
+    <string name="notifications_section_title">Notifications</string>
+    <string name="show_pre_alarm_notification">Show pre-alarm notification</string>
+    <string name="pre_alarm_minutes_hint">Minutes before alarm</string>
+    <string name="show_notification_options">Show notification options</string>
+    <string name="show_notification_options_desc">When disabled, notification options are hidden in the alarm creator. Disabling this disables notifications for existing alarms.</string>
+    <string name="pre_alarm_notification_message">rings at %1$s</string>
+    <string name="snooze_notification_title">Snoozing: %1$s</string>
+    <string name="snooze_notification_message">Next ring at %1$s</string>
+    <string name="pre_alarm_channel_name">Pre-alarm notification</string>
+    <string name="pre_alarm_channel_description">Notifications shown before an alarm rings</string>
+
+    <!-- Button settings -->
+    <string name="button_settings">Button settings</string>
+    <string name="stop_button_size">Stop button size</string>
+    <string name="snooze_button_size">Snooze button size</string>
+    <string name="show_button_settings">Show button settings</string>
+    <string name="show_button_settings_desc">When disabled, button size options are hidden in the alarm creator.</string>
+    <string name="button_position">Stop button position</string>
+    <string name="button_position_top">Top</string>
+    <string name="button_position_bottom">Bottom</string>
+    <string name="stop_button_color">Stop button color</string>
+    <string name="snooze_button_color">Snooze button color</string>
+    <string-array name="button_positions">
+        <item>Top</item>
+        <item>Bottom</item>
+    </string-array>
+    <string name="disable_button_settings_confirm_title">Reset button sizes?</string>
+    <string name="disable_button_settings_confirm_message">There are alarms with custom button sizes. Do you want to reset button sizes for all of them to default?</string>
+    <string-array name="button_sizes">
+        <item>Smallest (Default)</item>
+        <item>Small</item>
+        <item>Medium</item>
+        <item>Large</item>
+        <item>Largest</item>
+    </string-array>
+
+    <!-- Challenges -->
+    <string name="challenges">Challenges</string>
+    <string name="challenge_stop">Challenge required to stop</string>
+    <string name="challenge_snooze">Challenge required to snooze</string>
+    <string name="challenge_snooze_nth_label">Only for Nth snooze and after</string>
+    <string name="challenge_snooze_nth_hint">1 = every snooze</string>
+    <string name="select_challenges">Select challenges</string>
+    <string name="challenge_math">Math</string>
+    <string name="challenge_memory">Memory</string>
+    <string name="challenge_typing">Typing</string>
+    <string name="show_challenges">Show challenge options</string>
+    <string name="show_challenges_desc">When disabled, challenge settings are hidden in the alarm creator. Disabling this disables challenges for existing alarms.</string>
+    <string name="challenge_math_question">Solve: %1$d + %2$d = ?</string>
+    <string name="challenge_memory_instruction">Remember this number:</string>
+    <string name="challenge_typing_instruction">Type the following text:</string>
+    <string-array name="challenge_typing_texts">
+        <item>Wake up!</item>
+        <item>Rise and shine!</item>
+        <item>Get out of bed!</item>
+        <item>Time to start the day!</item>
+        <item>No more sleeping!</item>
+    </string-array>
+    <string name="challenge_wrong_answer">Wrong answer, try again</string>
+    <string name="challenge_complete">Challenge complete!</string>
+    <string name="show_again">Show again</string>
+    <string name="disable_challenges_confirm_title">Disable challenges?</string>
+    <string name="disable_challenges_confirm_message">There are alarms with challenges enabled. Do you want to disable challenges for all of them?</string>
+
+    <!-- Widget Configuration -->
+    <string name="configure_widget">Configure Widget</string>
+    <string name="background_color">Background Color</string>
+    <string name="background_opacity">Background Opacity</string>
+    <string name="text_color">Text Color</string>
+    <string name="text_size">Text Size</string>
+    <string name="text_opacity">Text Opacity</string>
+    <string name="visibility_threshold">Hide if alarm is further away than (hours)</string>
+    <string name="use_visibility_threshold">Enable visibility threshold</string>
+    <string name="alarm_to_show">Alarm to show</string>
+    <string name="next_alarm_option">Next alarm event</string>
+    <string name="next_repeating_alarm_option">Next repeating alarm</string>
+    <string name="next_onetime_alarm_option">Next one-time alarm</string>
+    <string name="add_widget">Add Widget</string>
+    <string name="save_widget_settings">Save settings</string>
+    <string name="invalid_color">Invalid color format. Use #RRGGBB</string>
+    <string name="countdown_format_days">%1$dd %2$02dh %3$02dm</string>
+    <string name="countdown_format_hours">%1$02dh %2$02dm</string>
+    <string name="select_color">Select Color</string>
+    <string name="color_hex_hint">#RRGGBB</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="show_alarm_name_option">Show alarm name</string>
+    <string name="widget_placeholder">--</string>
+    <string name="widget_time_format">%1$s, %2$s</string>
+    <string name="percentage_format">%1$d%%</string>
+    <string name="number_format">%1$d</string>
+    <string name="default_bg_opacity_value">66%</string>
+    <string name="default_text_size_value">16</string>
+    <string name="default_text_opacity_value">100%</string>
+    <string name="default_visibility_hours_hint">24</string>
+
+    <string name="silent_alarm_warning_title">Silent alarm?</string>
+    <string name="silent_alarm_warning_message">Neither audio nor vibration is selected. The alarm will ring quietly. Save anyway?</string>
+    <string name="challenge_gesture_conflict_title">Conflict with gesture</string>
+    <string name="challenge_gesture_conflict_stop_message">A gesture is already set to stop the alarm. Please disable the gesture first.</string>
+    <string name="challenge_gesture_conflict_snooze_message">A gesture is already set to snooze the alarm. Please disable the gesture first.</string>
+    <string name="gesture_challenge_conflict_title">Conflict with challenge</string>
+    <string name="gesture_challenge_conflict_stop_message">A challenge is already enabled for stopping the alarm. Please disable the challenge first.</string>
+    <string name="gesture_challenge_conflict_snooze_message">A challenge is already enabled for snoozing the alarm. Please disable the challenge first.</string>
+
+    <!-- Webhooks -->
+    <string name="webhooks">Webhooks</string>
+    <string name="add_webhook">Add Webhook</string>
+    <string name="edit_webhook">Edit Webhook</string>
+    <string name="webhook_name">Name</string>
+    <string name="webhook_url">URL</string>
+    <string name="webhook_method">Method</string>
+    <string name="webhook_payload">Payload (JSON)</string>
+    <string name="webhook_use_auth">Use Basic Auth</string>
+    <string name="webhook_username">Username</string>
+    <string name="webhook_password">Password</string>
+    <string name="no_webhooks_configured">No webhooks configured</string>
+    <string name="delete_webhook_confirm_title">Delete Webhook?</string>
+    <string name="delete_webhook_confirm_message">Are you sure you want to delete the webhook \"%1$s\"?</string>
+    <string name="webhooks_desc">Manage simple Webhook URLs that can be triggered by alarms.</string>
+    <string name="webhook_trigger_on_start">Trigger on ring</string>
+    <string name="webhook_trigger_on_stop">Trigger on stop</string>
+    <string name="webhook_trigger_on_snooze">Trigger on snooze</string>
+    <string name="select_webhooks">Select Webhooks</string>
+    <string name="test_webhook">Test</string>
+    <string name="testing_webhook">Testing webhook…</string>
+
+    <string name="one_time_alarm_disabled_toast">\"%1$s\" disabled</string>
+    <string name="override_conflict_title">Manual changes found</string>
+    <string name="override_conflict_message">Upcoming events of this alarm have manual changes. These will be removed if you save these settings.</string>
+    <string name="dismiss_menu">Dismiss menu</string>
+    <string name="current_color">Current color</string>
+    <string name="selected">Selected</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_get_started">Get Started</string>
+    <string name="onboarding_page1_title">Welcome to Your Alarm</string>
+    <string name="onboarding_page1_desc">A smart alarm app that adapts to your life. Create one-time alarms, or recurring alarms with customizable schedules.</string>
+    <string name="onboarding_page2_title">Holiday Skipping</string>
+    <string name="onboarding_page2_desc">Never wake up early on a holiday again. Configure your region to automatically skip public and school holidays (not available for all regions).</string>
+    <string name="onboarding_page3_title">Advanced Control</string>
+    <string name="onboarding_page3_desc">Pause alarms during your vacation, set up webhooks for home automation, and track all your upcoming events in one place.</string>
+
+    <!-- Backup -->
+    <string name="import_export_data">Import/Export</string>
+    <string name="export_data">Export data</string>
+    <string name="import_data">Import data</string>
+    <string name="export_success">Export successful</string>
+    <string name="export_failed">Export failed</string>
+    <string name="default_backup_filename">your_alarm_backup.zip</string>
+    <string name="import_success">Import successful</string>
+    <string name="import_failed">Import failed</string>
+    <string name="import_error_invalid_zip">The selected file is not a valid ZIP file.</string>
+    <string name="import_error_password_protected">The backup file is password protected or encrypted.</string>
+    <string name="import_error_invalid_structure">Invalid backup file structure. Required backup contents are missing.</string>
+    <string name="import_error_incompatible_data">Incompatible or corrupted backup data.</string>
+    <string name="import_confirm_title">Import data?</string>
+    <string name="import_confirm_message">This will replace all your current alarms and settings. The app will restart after the import. Continue?</string>
+    <string name="import_version_warning">This backup was created with a newer version of the app (%1$d vs %2$d). Importing it might cause crashes or data loss. Import anyway?</string>
+
+    <!-- Logging -->
+    <string name="logging_section_title">Logging</string>
+    <string name="log_level_title">Minimum log level</string>
+    <string name="log_retention_title">Log retention (days)</string>
+    <string name="log_level_debug">Debug</string>
+    <string name="log_level_info">Info</string>
+    <string name="log_level_warn">Warning</string>
+    <string name="log_level_error">Error</string>
+    <string name="log_load_history">Load full history</string>
+    <string name="inaccessible_audio_warning_title">Audio sources lost access</string>
+    <string name="inaccessible_audio_warning_message">Access to some files/folders was lost after the import. Please re-select the audio source for the affected alarms manually.</string>
+    <string name="inaccessible_audio_icon_desc">Alarm sound source missing</string>
+    <string name="admin_channel_name">System alerts</string>
+    <string name="admin_channel_description">Notifications about system issues or required manual steps</string>
+    <string name="exact_alarm_channel_name">Exact alarm alerts</string>
+    <string name="exact_alarm_channel_description">Notifications when exact alarm permission is missing</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_pauses"
+        android:title="@string/pauses"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_regions"
+        android:title="@string/regions"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_webhooks"
+        android:title="@string/webhooks"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_settings"
+        android:title="@string/settings"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_import_export"
+        android:title="@string/import_export_data"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_logs"
+        android:title="@string/log_viewer_title"
+        app:showAsAction="never" />
+</menu>

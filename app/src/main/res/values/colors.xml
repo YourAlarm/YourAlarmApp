@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#5c03c9</color>
+    <color name="colorPrimaryVariant">#FF3700B3</color>
+    <color name="colorOnPrimary">#FFFFFFFF</color>
+    <color name="colorSecondary">#7935CA</color>
+    <color name="colorOnSecondary">#FFFFFFFF</color>
+    <color name="colorAccent">#FFBB86FC</color>
+    <color name="colorPrimaryText">@color/colorPrimary</color>
+    <color name="colorSecondaryText">@color/colorSecondary</color>
+    <color name="colorSurface">#FFFFFFFF</color>
+    <color name="card_stroke_color">#1F000000</color>
+    <color name="spinnerPopupBorder">@color/colorPrimaryText</color>
+</resources>

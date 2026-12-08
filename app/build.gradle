@@ -1,0 +1,102 @@
+plugins {
+    alias libs.plugins.android.application
+    alias libs.plugins.google.devtools.ksp
+}
+
+def defaultAppVersionName = providers.gradleProperty("defaultAppVersionName").get().trim()
+def configuredAppVersionName = providers.gradleProperty("appVersionName").orNull?.trim()
+def envAppVersionName = System.getenv("APP_VERSION_NAME")?.trim()
+def appVersionName = configuredAppVersionName ?: envAppVersionName ?: defaultAppVersionName
+def keystorePath = System.getenv("KEYSTORE_FILE")?.trim()
+def releaseKeystoreFile = keystorePath ? file(keystorePath) : file("release.jks")
+def hasReleaseSigning = releaseKeystoreFile.exists() &&
+        System.getenv("KEYSTORE_PASSWORD")?.trim() &&
+        System.getenv("KEY_ALIAS")?.trim() &&
+        System.getenv("KEY_PASSWORD")?.trim()
+
+android {
+    namespace = 'app.youralarm'
+    compileSdk = 37
+
+    defaultConfig {
+        applicationId = "app.youralarm"
+        minSdk = 34
+        targetSdk = 37
+        versionCode = 1
+        versionName = appVersionName
+
+        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    signingConfigs {
+        if (hasReleaseSigning) {
+            release {
+                storeFile = releaseKeystoreFile
+                storePassword = System.getenv("KEYSTORE_PASSWORD")
+                keyAlias = System.getenv("KEY_ALIAS")
+                keyPassword = System.getenv("KEY_PASSWORD")
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled = false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            if (hasReleaseSigning) {
+                signingConfig = signingConfigs.release
+            }
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_21
+        targetCompatibility = JavaVersion.VERSION_21
+    }
+
+    buildFeatures {
+        viewBinding = true
+    }
+}
+
+dependencies {
+    implementation libs.androidx.core.ktx
+    implementation libs.androidx.documentfile
+    implementation libs.androidx.appcompat
+    implementation libs.androidx.activity.ktx
+    implementation libs.material
+    implementation libs.androidx.constraintlayout
+    implementation libs.androidx.recyclerview
+
+    // Room
+    implementation libs.androidx.room.runtime
+    implementation libs.androidx.room.ktx
+    ksp libs.androidx.room.compiler
+
+    // Retrofit + Gson
+    implementation libs.retrofit
+    implementation libs.okhttp
+    implementation libs.converter.gson
+    implementation libs.gson
+
+    // Lifecycle / ViewModel / Coroutines
+    implementation libs.androidx.lifecycle.viewmodel.ktx
+    implementation libs.androidx.lifecycle.livedata.ktx
+    implementation libs.androidx.lifecycle.runtime.ktx
+    implementation libs.kotlinx.coroutines.android
+
+    // WorkManager
+    implementation libs.androidx.work.runtime.ktx
+
+    // Widget
+    implementation libs.androidx.appcompat
+
+    testImplementation libs.junit
+    androidTestImplementation libs.androidx.junit
+    androidTestImplementation libs.androidx.test.core.ktx
+    androidTestImplementation libs.androidx.espresso.core
+    androidTestImplementation libs.androidx.espresso.contrib
+    androidTestImplementation libs.androidx.espresso.intents
+    androidTestImplementation libs.androidx.uiautomator
+    androidTestImplementation libs.androidx.work.testing
+}

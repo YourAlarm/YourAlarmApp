@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Edit alarm behavior update">
+  <rect width="1200" height="800" fill="#f7f9fc"/>
+  <rect x="60" y="60" width="1080" height="680" rx="24" fill="#ffffff" stroke="#d8dee9" stroke-width="3"/>
+  <text x="100" y="120" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#212121">Edit alarm behavior update</text>
+  <rect x="100" y="170" width="1000" height="170" rx="18" fill="#eef3f8"/>
+  <text x="130" y="215" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#212121">Bridge-day skip reminder</text>
+  <text x="130" y="260" font-family="Arial, sans-serif" font-size="24" fill="#4a5568">• Time picker opens automatically only on the first enable</text>
+  <text x="130" y="302" font-family="Arial, sans-serif" font-size="24" fill="#4a5568">• After that, the saved time is changed manually from the time field</text>
+  <rect x="100" y="390" width="1000" height="240" rx="18" fill="#eef3f8"/>
+  <text x="130" y="435" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#212121">Holiday / School holiday</text>
+  <text x="130" y="480" font-family="Arial, sans-serif" font-size="24" fill="#4a5568">• Country and region are copied from the other section only when</text>
+  <text x="160" y="522" font-family="Arial, sans-serif" font-size="24" fill="#4a5568">no value has ever been selected for this section yet</text>
+  <text x="130" y="575" font-family="Arial, sans-serif" font-size="24" fill="#4a5568">• Existing saved selections stay in place when the option is toggled again</text>
+</svg>

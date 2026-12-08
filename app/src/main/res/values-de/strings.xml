@@ -1,0 +1,462 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dein Wecker</string>
+    <string name="alarms_title">Wecker</string>
+    <string name="add_alarm">Wecker hinzufügen</string>
+    <string name="one_time_alarm">Einmaliger Wecker</string>
+    <string name="recurring_alarm">Wochenplan</string>
+    <string name="custom_schedule_alarm">Benutzerdefiniert</string>
+    <string name="custom_schedule_days">Anzahl der Tage (1–28)</string>
+    <string name="custom_schedule_label">Tage</string>
+    <string name="custom_schedule_start_date">Startdatum</string>
+    <string name="day_n">Tag %d</string>
+    <string name="day_range">Tag %1$d-%2$d</string>
+    <string name="edit_alarm">Wecker bearbeiten</string>
+    <string name="edit_alarm_name">Weckername bearbeiten</string>
+    <string name="abort_edit_alarm_name">Bearbeiten des Weckernamens abbrechen</string>
+    <string name="alarm_name">Name</string>
+    <string name="default_alarm_name">Wecker</string>
+    <string name="default_alarm_name_format">Wecker %d</string>
+    <string name="error_name_required">Wecker-Name ist erforderlich</string>
+    <string name="error_custom_schedule_days_required">Anzahl der Tage ist erforderlich</string>
+    <string name="error_custom_schedule_days_invalid">Anzahl der Tage muss zwischen 1 und 28 liegen</string>
+    <string name="error_positive_number_required">Bitte eine positive Zahl eingeben</string>
+    <string name="days_of_week">Wochentage</string>
+    <string name="alarm_date">Datum</string>
+    <string name="mon">Mo</string>
+    <string name="tue">Di</string>
+    <string name="wed">Mi</string>
+    <string name="thu">Do</string>
+    <string name="fri">Fr</string>
+    <string name="sat">Sa</string>
+    <string name="sun">So</string>
+    <string-array name="week_days_short">
+        <item>Mo</item>
+        <item>Di</item>
+        <item>Mi</item>
+        <item>Do</item>
+        <item>Fr</item>
+        <item>Sa</item>
+        <item>So</item>
+    </string-array>
+    <string name="holiday_options">Feiertagsoptionen</string>
+    <string name="skip_holidays">Feiertage überspringen</string>
+    <string name="skip_school_holidays">Schulferien überspringen</string>
+    <string name="holiday_country">Land</string>
+    <string name="holiday_region">Region</string>
+    <string name="holiday_region_all">Alle Regionen</string>
+    <string name="alarm_sound">Weckton</string>
+    <string name="play_alarm_sound">Weckton abspielen</string>
+    <string name="default_sound">Standard-Weckton</string>
+    <string name="reset_to_default">Auf Standard zurücksetzen</string>
+    <string name="pick_audio">Audio wählen</string>
+    <string name="play_preview">Vorschau abspielen</string>
+    <string name="stop_preview">Vorschau stoppen</string>
+    <string name="pick_sound_file">Datei/Playlist wählen</string>
+    <string name="pick_folder">Ordner wählen</string>
+    <string name="shuffle_audio">Zufallswiedergabe für Töne</string>
+    <string name="set_sound_url">URL eingeben</string>
+    <string name="folder_contains_no_audio">Ausgewählter Ordner enthält keine Audio-Dateien</string>
+    <string name="sound_url_hint">URL</string>
+    <string name="invalid_sound_url">Bitte eine gültige URL eingeben</string>
+    <string name="snooze_minutes_hint">Schlummerdauer (Minuten)</string>
+    <string name="invalid_snooze_time">Bitte eine positive Zahl eingeben</string>
+    <string name="alarm_time">Uhrzeit</string>
+    <string name="alarm_plan">Weckplan</string>
+    <string name="same_time_every_day">Jeden Tag zur gleichen Zeit</string>
+    <string name="same_time_every_day_info">Einen Tag lange drücken, um die Uhrzeit zu setzen</string>
+    <string name="one_time_alarm_in_past_confirm_title">Alarm in der Vergangenheit speichern?</string>
+    <string name="one_time_alarm_in_past_confirm_message">Die Alarmzeit liegt bereits in der Vergangenheit. Möchtest du ihn trotzdem speichern?</string>
+    <string name="one_time_alarm_in_past_cannot_enable">Einmalige Alarme in der Vergangenheit können nicht aktiviert werden</string>
+    <string name="time_cannot_be_in_past">Weckerzeit kann nicht in der Vergangenheit liegen</string>
+    <string name="day_with_time">%1$s\n%2$s</string>
+    <string name="save_alarm">Wecker speichern</string>
+    <string name="alarm_saved">\"%1$s\" gespeichert</string>
+    <string name="alarm_ring_in">\"%1$s\" klingelt in %2$s</string>
+    <string name="alarm_ring_tomorrow">\"%1$s\" klingelt morgen um %2$s Uhr</string>
+    <string name="alarm_ring_on">\"%1$s\" klingelt am %2$s um %3$s Uhr</string>
+    <string name="alarm_enabled">\"%1$s\" aktiviert</string>
+    <string name="alarm_disabled">\"%1$s\" deaktiviert</string>
+    <plurals name="hours_remaining">
+        <item quantity="one">%d Stunde</item>
+        <item quantity="other">%d Stunden</item>
+    </plurals>
+    <plurals name="minutes_remaining">
+        <item quantity="one">%d Minute</item>
+        <item quantity="other">%d Minuten</item>
+    </plurals>
+    <plurals name="seconds_remaining">
+        <item quantity="one">%d Sekunde</item>
+        <item quantity="other">%d Sekunden</item>
+    </plurals>
+    <string name="alarm_saved_for">Wecker gespeichert für %1$s, %2$s</string>
+    <string name="alarm_saved_next">Wecker gespeichert - nächstes Ereignis: %1$s, %2$s</string>
+    <string name="no_alarms">Keine Wecker gesetzt.\n+ drücken, um einen hinzuzufügen.</string>
+    <string name="no_days">Kein Tag ausgewählt</string>
+    <string name="custom_schedule_summary">%1$d-Tage-Zyklus: %2$s</string>
+    <string name="every_day_custom_format">Jeden Tag (%1$d-Tage-Zyklus)</string>
+    <string name="select_at_least_one_day">Bitte mindestens einen Tag auswählen</string>
+    <string name="holiday_region_missing">Bitte eine Region zum Überspringen von Feiertagen auswählen</string>
+    <string name="school_holiday_region_missing">Bitte eine Region zum Überspringen von Schulferien auswählen</string>
+    <string name="color_section_title">Farbe</string>
+    <string name="alarm_color_picker_label">Weckerfarbe</string>
+    <string name="remove_color">Farbe entfernen</string>
+    <string name="no_color">Keine</string>
+    <string name="select_location"><i>Wählen…</i></string>
+    <string name="alarm_ringing">Wecker klingelt!</string>
+    <string name="dismiss">Ausschalten</string>
+    <string name="snooze">Schlummern</string>
+    <string name="snoozing">Schlummern</string>
+    <plurals name="snooze_minutes_label">
+        <item quantity="one">%d Minute schlummern</item>
+        <item quantity="other">%d Minuten schlummern</item>
+    </plurals>
+    <string name="upcoming_events">Ereignisse</string>
+    <string name="overridden">Geändert</string>
+    <string name="disabled_event">Deaktiviert</string>
+    <string name="paused_event">Pausiert</string>
+    <string name="disabled_and_changed_event">%1$s • %2$s</string>
+    <string name="enable">Aktivieren</string>
+    <string name="disable">Deaktivieren</string>
+    <string name="skip">Überspringen</string>
+    <string name="change_time">Zeit ändern</string>
+    <plurals name="showing_next_n_events">
+        <item quantity="one">Das nächste Ereignis</item>
+        <item quantity="other">Die nächsten %1$d Ereignisse</item>
+    </plurals>
+    <plurals name="showing_n_events_next_m_months">
+        <item quantity="one">%1$d Ereignis in den nächsten %2$d Monaten</item>
+        <item quantity="other">%1$d Ereignisse in den nächsten %2$d Monaten</item>
+    </plurals>
+    <plurals name="showing_n_events_next_month">
+        <item quantity="one">%1$d Ereignis im nächsten Monat</item>
+        <item quantity="other">%1$d Ereignisse im nächsten Monat</item>
+    </plurals>
+    <plurals name="no_events_n_months">
+        <item quantity="one">Keine Ereignisse im nächsten %1$d Monat</item>
+        <item quantity="other">Keine Ereignisse in den nächsten %1$d Monaten</item>
+    </plurals>
+    <string name="no_events_one_month">Keine Ereignisse im nächsten Monat</string>
+    <string name="no_upcoming_events">Keine anstehenden Ereignisse</string>
+    <string name="next_alarm_countdown">Countdown zum nächsten Wecker</string>
+    <string name="next_alarm_time">Datum und Uhrzeit des nächsten Weckers</string>
+    <string name="widget_countdown">Countdown</string>
+    <string name="widget_time">Uhrzeit</string>
+    <string name="today">Heute</string>
+    <string name="tomorrow">Morgen</string>
+    <string name="no_alarm_set">Kein Wecker gesetzt</string>
+    <string name="alarm_channel_name">Wecker</string>
+    <string name="alarm_channel_description">Benachrichtigungen für klingende Wecker</string>
+    <string name="ringtone_volume">Lautstärke (%d%%)</string>
+    <string name="fade_in_sound">Weckton einblenden</string>
+    <string name="fade_in_hint">Einblendzeit (Sekunden)</string>
+    <string name="max_ring_duration_enabled">Maximale Klingeldauer begrenzen</string>
+    <string name="max_ring_duration_hint">Maximale Klingeldauer (Minuten)</string>
+    <string name="invalid_max_ring_duration">Bitte eine positive Minutenzahl eingeben</string>
+    <string name="log_viewer_title">Protokoll</string>
+    <string name="log_share">Protokoll teilen</string>
+    <string name="log_empty">Noch keine Einträge.</string>
+    <string name="log_share_subject">Dein Wecker Protokoll</string>
+    <string name="notification_permission_required">Benachrichtigungsberechtigung ist für Wecker erforderlich</string>
+    <string name="exact_alarm_permission_warning_title">Berechtigung für genaue Wecker fehlt</string>
+    <string name="exact_alarm_permission_warning_message">Die App benötigt die Berechtigung zum Einstellen genauer Wecker, damit deine Wecker pünktlich klingeln. Bitte erteile die Berechtigung in den Systemeinstellungen.</string>
+    <string name="grant_permission">Berechtigung erteilen</string>
+    <string name="unsaved_changes_title">Ungespeicherte Änderungen</string>
+    <string name="unsaved_changes_message">Änderungen vor dem Verlassen übernehmen?</string>
+    <string name="apply_changes">Übernehmen</string>
+    <string name="discard_changes">Verwerfen</string>
+    <string name="bridge_day_check_opt_in">Auf Wecker an Brückentagen hinweisen</string>
+    <string name="bridge_day_reminder_time">Zeit für Hinweis am Vortag</string>
+    <string name="bridge_day_notification_title">Wecker für Brückentag?</string>
+    <string name="bridge_day_notification_message">Morgen klingelt \"%1$s\" um %2$s. Ist dieser Wecker nötig?</string>
+    <string name="bridge_day_disable_tomorrow_action">Für morgen deaktivieren</string>
+    <string name="bridge_day_default_alarm_name">Unbenannter Wecker</string>
+
+    <!-- Pause alarm -->
+    <string name="action_pause">Pausieren</string>
+    <string name="action_unpause">Fortsetzen</string>
+    <string name="pause_dialog_title">Wecker pausieren</string>
+    <string name="pause_from">Von</string>
+    <string name="pause_to">Bis</string>
+    <string name="unpause_confirm_title">Wecker fortsetzen</string>
+    <string name="paused_until">Pausiert bis %1$s</string>
+    <string name="paused_from_to">Pausiert vom %1$s bis %2$s</string>
+
+    <string name="pauses">Pausen</string>
+    <string name="add_pause">Pause hinzufügen</string>
+    <string name="edit_pause">Pause bearbeiten</string>
+    <string name="no_pauses_configured">Keine Pausen konfiguriert</string>
+    <string name="delete_pause_confirm_title">Pause löschen?</string>
+    <string name="delete_pause_confirm_message">Bist du sicher, dass du diese Pause löschen möchtest?</string>
+    <string name="select_alarms">Wecker auswählen</string>
+    <string name="please_select_alarms">Bitte mindestens einen Wecker auswählen</string>
+    <string name="select_date_range">Zeitraum auswählen</string>
+    <string name="please_select_date_range">Bitte Zeitraum auswählen</string>
+    <string name="all_recurring_alarms">Alle wiederkehrenden Wecker</string>
+    <string name="recurring_alarms_only">(Nur wiederkehrende Wecker)</string>
+
+    <string name="vibration">Vibration</string>
+    <string name="vibrate_when_alarm">Beim Wecken vibrieren</string>
+    <string name="fade_in_vibration">Vibration einblenden</string>
+    <string name="snooze_enabled">Schlummern erlauben</string>
+    <string name="limit_snooze_count">Schlummeranzahl begrenzen</string>
+    <string name="max_snooze_count_hint">Maximale Schlummeranzahl</string>
+
+    <!-- Delete alarm -->
+    <string name="delete_alarm">Wecker löschen</string>
+    <string name="delete_alarm_confirm_title">Wecker löschen</string>
+    <string name="delete_alarm_confirm_message">Diesen Wecker wirklich löschen?</string>
+    <string name="delete">Löschen</string>
+
+    <!-- Challenges -->
+    <string name="challenges">Herausforderungen</string>
+    <string name="challenge_stop">Herausforderung zum Ausschalten</string>
+    <string name="challenge_snooze">Herausforderung zum Schlummern</string>
+    <string name="challenge_snooze_nth_label">Erst ab dem N-ten Schlummern</string>
+    <string name="challenge_snooze_nth_hint">1 = bei jedem Schlummern</string>
+    <string name="select_challenges">Herausforderungen wählen</string>
+    <string name="challenge_math">Mathe</string>
+    <string name="challenge_memory">Gedächtnis</string>
+    <string name="challenge_typing">Tippen</string>
+    <string name="show_challenges">Herausforderungsoptionen anzeigen</string>
+    <string name="show_challenges_desc">Wenn deaktiviert, werden die Herausforderungs-Einstellungen bei der Weckererstellung ausgeblendet. Das Deaktivieren deaktiviert Herausforderungen für bestehende Wecker.</string>
+    <string name="challenge_math_question">Löse: %1$d + %2$d = ?</string>
+    <string name="challenge_memory_instruction">Zahl merken:</string>
+    <string name="challenge_typing_instruction">Tippe folgenden Text ein:</string>
+    <string-array name="challenge_typing_texts">
+        <item>Aufwachen!</item>
+        <item>Raus aus den Federn!</item>
+        <item>Zeit zum Aufstehen!</item>
+        <item>Der Tag beginnt!</item>
+        <item>Nicht mehr schlafen!</item>
+    </string-array>
+    <string name="challenge_wrong_answer">Falsche Antwort, versuche es erneut</string>
+    <string name="challenge_complete">Herausforderung abgeschlossen!</string>
+    <string name="show_again">Nochmal anzeigen</string>
+    <string name="disable_challenges_confirm_title">Herausforderungen deaktivieren?</string>
+    <string name="disable_challenges_confirm_message">Es gibt Wecker mit aktivierten Herausforderungen. Möchtest du Herausforderungen für alle Wecker deaktivieren?</string>
+
+    <!-- Gesture settings -->
+    <string name="gesture_settings">Gestensteuerung</string>
+    <string name="shake_gesture">Schüttel-Geste</string>
+    <string name="shake_count_hint">Anzahl Erschütterungen</string>
+    <string name="flip_gesture">Umdreh-Geste</string>
+    <string name="gesture_action_label">Aktion</string>
+    <string name="gesture_action_dismiss">Ausschalten</string>
+    <string name="gesture_action_snooze">Schlummern</string>
+    <string-array name="gesture_actions">
+        <item>Ausschalten</item>
+        <item>Schlummern</item>
+    </string-array>
+    <!-- Settings -->
+    <string name="regions">Regionen</string>
+    <string name="settings">Einstellungen</string>
+    <string name="theme_setting_title">Aussehen</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Hell</string>
+    <string name="theme_dark">Dunkel</string>
+    <string name="alarm_list_view_title">Ansicht der Weckerliste</string>
+    <string name="alarm_sort_order_subtitle">Sortierreihenfolge</string>
+    <string name="event_count_limit_subtitle">Anzahlbegrenzung</string>
+    <string name="edit_alarm_view_title">Ansicht der Weckerbearbeitung</string>
+    <string name="sort_by_next_event">Nach Ereignis</string>
+    <string name="sort_by_name">Nach Name</string>
+    <string name="show_disabled_alarms_last">Deaktivierte Wecker zuletzt anzeigen</string>
+    <string name="show_snoozing">Schlummeroptionen anzeigen</string>
+    <string name="show_snoozing_desc">Wenn deaktiviert, werden die Schlummer-Einstellungen bei der Weckererstellung und -bearbeitung ausgeblendet. Das Deaktivieren deaktiviert das Schlummern für bestehende Wecker.</string>
+    <string name="show_gesture_controls">Gestenoptionen anzeigen</string>
+    <string name="show_gesture_controls_desc">Wenn deaktiviert, werden die Gestensteuerungs-Einstellungen bei der Weckererstellung und -bearbeitung ausgeblendet. Das Deaktivieren deaktiviert Gesten für bestehende Wecker.</string>
+    <string name="show_vibration_options">Vibrationsoptionen anzeigen</string>
+    <string name="show_vibration_options_desc">Wenn deaktiviert, werden die Vibrationseinstellungen bei der Weckererstellung und -bearbeitung ausgeblendet. Das Deaktivieren deaktiviert die Vibration für bestehende Wecker.</string>
+    <string name="holiday_locations">Feiertagsregionen</string>
+    <string name="holiday_locations_desc">Verwalte die Liste der verfügbaren Länder und Regionen für das Überspringen von Weckern an Feiertagen.</string>
+    <string name="add_location">Region hinzufügen</string>
+    <string name="no_locations_configured">Keine Regionen konfiguriert</string>
+    <string name="add_location_title">Region hinzufügen</string>
+    <string name="select_country">Land auswählen</string>
+    <string name="select_region">Bundesland/Region auswählen</string>
+    <string name="regions_not_supported">Regionen werden für dieses Land nicht unterstützt</string>
+    <string name="location_already_exists">Region existiert bereits</string>
+    <string name="disable_snooze_confirm_title">Schlummern deaktivieren?</string>
+    <string name="disable_snooze_confirm_message">Es gibt Wecker mit Schlummereinstellungen. Möchtest du Schlummern für alle Wecker deaktivieren?</string>
+    <string name="disable_gestures_confirm_title">Gestensteuerung deaktivieren?</string>
+    <string name="disable_gestures_confirm_message">Es gibt Wecker mit aktivierter Gestensteuerung. Möchtest du die Gestensteuerung für alle Wecker deaktivieren?</string>
+    <string name="disable_vibration_confirm_title">Vibration deaktivieren?</string>
+    <string name="disable_vibration_confirm_message">Es gibt Wecker mit aktivierter Vibration. Möchtest du die Vibration für alle Wecker deaktivieren?</string>
+    <string name="disable_notifications_confirm_title">Vorab-Benachrichtigungen deaktivieren?</string>
+    <string name="disable_notifications_confirm_message">Es gibt Wecker mit aktivierten Vorab-Benachrichtigungen. Möchtest du Vorab-Benachrichtigungen für alle Wecker deaktivieren?</string>
+    <string name="delete_location_confirm_title">Region löschen?</string>
+    <string name="delete_location_confirm_message">Die Region \"%1$s\" wird derzeit von einigen Weckern verwendet. Bist du sicher, dass du diese löschen möchtest?</string>
+    <string name="abort">Abbrechen</string>
+    <string name="error_loading_countries">Länder konnten nicht geladen werden. Bitte überprüfe deine Internetverbindung.</string>
+    <string name="error_loading_holidays">Feiertagsdaten konnten nicht geladen werden. Bitte überprüfe deine Internetverbindung.</string>
+    <string name="refresh_region_data">Regionsdaten aktualisieren</string>
+    <string name="refreshing">Aktualisiere…</string>
+    <string name="data_refreshed">Daten aktualisiert</string>
+    <string name="supports_holidays">Gesetzliche Feiertage</string>
+    <string name="supports_school_holidays">Schulferien</string>
+    <string name="preview_holidays">Vorschau Feiertage</string>
+    <string name="preview_school_holidays">Vorschau Schulferien</string>
+    <string name="holiday_preview_title">Feiertagsvorschau (%1$d)</string>
+    <string name="no_holidays_found">Keine Feiertage gefunden</string>
+    <string name="save_settings">Einstellungen speichern</string>
+    <string name="settings_saved">Einstellungen gespeichert</string>
+
+    <string name="upcoming_events_limit_title">Ansicht bevorstehender Ereignisse</string>
+    <string name="show_paused_events">Pausierte Ereignisse anzeigen</string>
+    <string name="limit_months">Nach Monaten</string>
+    <string name="limit_count">Nach Anzahl</string>
+    <string name="upcoming_limit_value_hint">Begrenzung</string>
+
+    <!-- Notification Settings -->
+    <string name="notifications_section_title">Benachrichtigungen</string>
+    <string name="show_pre_alarm_notification">Vorab-Benachrichtigung anzeigen</string>
+    <string name="pre_alarm_minutes_hint">Minuten vor dem Wecken</string>
+    <string name="show_notification_options">Benachrichtigungsoptionen anzeigen</string>
+    <string name="show_notification_options_desc">Wenn deaktiviert, werden die Benachrichtigungseinstellungen bei der Weckererstellung ausgeblendet. Das Deaktivieren deaktiviert Benachrichtigungen für bestehende Wecker.</string>
+    <string name="pre_alarm_notification_message">klingelt um %1$s Uhr</string>
+    <string name="snooze_notification_title">Schlummern: %1$s</string>
+    <string name="snooze_notification_message">Nächstes Klingeln um %1$s</string>
+    <string name="pre_alarm_channel_name">Vorab-Benachrichtigung</string>
+    <string name="pre_alarm_channel_description">Benachrichtigungen, die vor dem Wecken angezeigt werden</string>
+
+    <!-- Button settings -->
+    <string name="button_settings">Button-Einstellungen</string>
+    <string name="stop_button_size">Größe der Stopp-Taste</string>
+    <string name="snooze_button_size">Größe der Schlummer-Taste</string>
+    <string name="show_button_settings">Button-Einstellungen anzeigen</string>
+    <string name="show_button_settings_desc">Wenn deaktiviert, werden die Optionen für die Button-Größe bei der Weckererstellung ausgeblendet.</string>
+    <string name="button_position">Position der Stopp-Taste</string>
+    <string name="button_position_top">Oben</string>
+    <string name="button_position_bottom">Unten</string>
+    <string name="stop_button_color">Farbe der Stopp-Taste</string>
+    <string name="snooze_button_color">Farbe der Schlummer-Taste</string>
+    <string-array name="button_positions">
+        <item>Oben</item>
+        <item>Unten</item>
+    </string-array>
+    <string name="disable_button_settings_confirm_title">Button-Größen zurücksetzen?</string>
+    <string name="disable_button_settings_confirm_message">Es gibt Wecker mit angepassten Button-Größen. Möchtest du die Button-Größen für alle Wecker auf den Standard zurücksetzen?</string>
+    <string-array name="button_sizes">
+        <item>Am kleinsten (Standard)</item>
+        <item>Klein</item>
+        <item>Mittel</item>
+        <item>Groß</item>
+        <item>Am größten</item>
+    </string-array>
+
+    <!-- Widget Configuration -->
+    <string name="configure_widget">Widget konfigurieren</string>
+    <string name="background_color">Hintergrundfarbe</string>
+    <string name="background_opacity">Hintergrunddeckkraft</string>
+    <string name="text_color">Textfarbe</string>
+    <string name="text_size">Textgröße</string>
+    <string name="text_opacity">Textdeckkraft</string>
+    <string name="visibility_threshold">Ausblenden, wenn Wecker weiter entfernt als (Stunden)</string>
+    <string name="use_visibility_threshold">Sichtbarkeitsschwelle aktivieren</string>
+    <string name="alarm_to_show">Anzuzeigender Wecker</string>
+    <string name="next_alarm_option">Nächstes Weckereignis</string>
+    <string name="next_repeating_alarm_option">Nächster wiederkehrender Wecker</string>
+    <string name="next_onetime_alarm_option">Nächster einmaliger Wecker</string>
+    <string name="add_widget">Widget hinzufügen</string>
+    <string name="save_widget_settings">Einstellungen speichern</string>
+    <string name="invalid_color">Ungültiges Farbformat. Verwende #RRGGBB</string>
+    <string name="countdown_format_days">%1$dd %2$dh %3$02dm</string>
+    <string name="countdown_format_hours">%1$dh %2$02dm</string>
+    <string name="select_color">Farbe auswählen</string>
+    <string name="color_hex_hint">#RRGGBB</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="ok">OK</string>
+    <string name="show_alarm_name_option">Weckernamen anzeigen</string>
+    <string name="widget_placeholder">--</string>
+    <string name="widget_time_format">%1$s, %2$s</string>
+    <string name="percentage_format">%1$d%%</string>
+    <string name="number_format">%1$d</string>
+    <string name="default_bg_opacity_value">66%</string>
+    <string name="default_text_size_value">16</string>
+    <string name="default_text_opacity_value">100%</string>
+    <string name="default_visibility_hours_hint">24</string>
+
+    <string name="silent_alarm_warning_title">Stiller Wecker?</string>
+    <string name="silent_alarm_warning_message">Weder Ton noch Vibration ist ausgewählt. Der Wecker wird lautlos klingeln. Trotzdem speichern?</string>
+    <string name="challenge_gesture_conflict_title">Konflikt mit Geste</string>
+    <string name="challenge_gesture_conflict_stop_message">Es ist bereits eine Geste zum Ausschalten des Weckers festgelegt. Bitte deaktiviere zuerst die Geste.</string>
+    <string name="challenge_gesture_conflict_snooze_message">Es ist bereits eine Geste zum Schlummern des Weckers festgelegt. Bitte deaktiviere zuerst die Geste.</string>
+    <string name="gesture_challenge_conflict_title">Konflikt mit Herausforderung</string>
+    <string name="gesture_challenge_conflict_stop_message">Es ist bereits eine Herausforderung zum Ausschalten des Weckers aktiviert. Bitte deaktiviere zuerst die Herausforderung.</string>
+    <string name="gesture_challenge_conflict_snooze_message">Es ist bereits eine Herausforderung zum Schlummern des Weckers aktiviert. Bitte deaktiviere zuerst die Herausforderung.</string>
+
+    <!-- Webhooks -->
+    <string name="webhooks">Webhooks</string>
+    <string name="add_webhook">Webhook hinzufügen</string>
+    <string name="edit_webhook">Webhook bearbeiten</string>
+    <string name="webhook_name">Name</string>
+    <string name="webhook_url">URL</string>
+    <string name="webhook_method">Methode</string>
+    <string name="webhook_payload">Payload (JSON)</string>
+    <string name="webhook_use_auth">Basic Auth verwenden</string>
+    <string name="webhook_username">Benutzername</string>
+    <string name="webhook_password">Passwort</string>
+    <string name="no_webhooks_configured">Keine Webhooks konfiguriert</string>
+    <string name="delete_webhook_confirm_title">Webhook löschen?</string>
+    <string name="delete_webhook_confirm_message">Bist du sicher, dass du den Webhook \"%1$s\" löschen möchtest?</string>
+    <string name="webhooks_desc">Einfache Webhook-URLs verwalten, die von Weckern ausgelöst werden können.</string>
+    <string name="webhook_trigger_on_start">Beim Klingeln auslösen</string>
+    <string name="webhook_trigger_on_stop">Beim Ausschalten auslösen</string>
+    <string name="webhook_trigger_on_snooze">Beim Schlummern auslösen</string>
+    <string name="select_webhooks">Webhooks auswählen</string>
+    <string name="test_webhook">Testen</string>
+    <string name="testing_webhook">Webhook wird getestet…</string>
+
+    <string name="one_time_alarm_disabled_toast">\"%1$s\" deaktiviert</string>
+    <string name="override_conflict_title">Manuelle Änderungen gefunden</string>
+    <string name="override_conflict_message">Für zukünftige Ereignisse dieses Weckers liegen manuelle Änderungen vor. Diese werden entfernt, wenn du diese Einstellungen speicherst.</string>
+    <string name="dismiss_menu">Menü schließen</string>
+    <string name="current_color">Aktuelle Farbe</string>
+    <string name="selected">Ausgewählt</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_skip">Überspringen</string>
+    <string name="onboarding_next">Weiter</string>
+    <string name="onboarding_get_started">Los geht\'s</string>
+    <string name="onboarding_page1_title">Willkommen bei Dein Wecker</string>
+    <string name="onboarding_page1_desc">Eine intelligente Wecker-App, die sich deinem Leben anpasst. Erstelle mühelos einmalige Wecker oder wiederkehrende Wecker mit anpassbarem Zeitplan.</string>
+    <string name="onboarding_page2_title">Feiertage überspringen</string>
+    <string name="onboarding_page2_desc">Nie wieder an einem Feiertag zu früh aufstehen. Konfiguriere deine Region, um gesetzliche Feiertage und Schulferien automatisch zu überspringen (nicht für alle Regionen verfügbar).</string>
+    <string name="onboarding_page3_title">Fortgeschrittene Funktionen</string>
+    <string name="onboarding_page3_desc">Pausiere Wecker während deines Urlaubs, richte Webhooks für die Heimautomatisierung ein und behalte alle anstehenden Ereignisse an einem Ort im Blick.</string>
+
+    <!-- Backup -->
+    <string name="import_export_data">Import/Export</string>
+    <string name="export_data">Daten exportieren</string>
+    <string name="import_data">Daten importieren</string>
+    <string name="export_success">Export erfolgreich</string>
+    <string name="export_failed">Export fehlgeschlagen</string>
+    <string name="default_backup_filename">dein_wecker_backup.zip</string>
+    <string name="import_success">Import erfolgreich</string>
+    <string name="import_failed">Import fehlgeschlagen</string>
+    <string name="import_error_invalid_zip">Die ausgewählte Datei ist keine gültige ZIP-Datei.</string>
+    <string name="import_error_password_protected">Die Backup-Datei ist passwortgeschützt oder verschlüsselt.</string>
+    <string name="import_error_invalid_structure">Ungültige Backup-Dateistruktur. Erforderliche Backup-Inhalte fehlen.</string>
+    <string name="import_error_incompatible_data">Inkompatible oder beschädigte Backup-Daten.</string>
+    <string name="import_confirm_title">Daten importieren?</string>
+    <string name="import_confirm_message">Dies wird alle aktuellen Wecker und Einstellungen ersetzen. Die App wird nach dem Import neu gestartet. Fortfahren?</string>
+    <string name="import_version_warning">Dieses Backup wurde mit einer neueren Version der App erstellt (%1$d vs %2$d). Der Import kann zu Abstürzen oder Datenverlust führen. Trotzdem importieren?</string>
+
+    <!-- Logging -->
+    <string name="logging_section_title">Logging</string>
+    <string name="log_level_title">Mindest-Loglevel</string>
+    <string name="log_retention_title">Log-Aufbewahrung (Tage)</string>
+    <string name="log_level_debug">Debug</string>
+    <string name="log_level_info">Info</string>
+    <string name="log_level_warn">Warnung</string>
+    <string name="log_level_error">Fehler</string>
+    <string name="log_load_history">Vollständiges Log laden</string>
+    <string name="inaccessible_audio_warning_title">Zugriff auf Audioquellen verloren</string>
+    <string name="inaccessible_audio_warning_message">Der Zugriff auf einige Dateien/Ordner ging nach dem Import verloren. Bitte wähle die Audioquelle für die betroffenen Wecker manuell erneut aus.</string>
+    <string name="inaccessible_audio_icon_desc">Weckton-Quelle fehlt</string>
+    <string name="admin_channel_name">System-Benachrichtigungen</string>
+    <string name="admin_channel_description">Benachrichtigungen über Systemprobleme oder erforderliche manuelle Schritte</string>
+    <string name="exact_alarm_channel_name">Genaue-Wecker-Benachrichtigungen</string>
+    <string name="exact_alarm_channel_description">Benachrichtigungen, wenn die Berechtigung für genaue Wecker fehlt</string>
+</resources>
