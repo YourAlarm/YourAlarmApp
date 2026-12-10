@@ -11,6 +11,7 @@ import androidx.test.espresso.matcher.ViewMatchers.withText
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import app.youralarm.data.SettingsRepository
+import org.hamcrest.Matchers.allOf
 import org.junit.After
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
@@ -86,7 +87,7 @@ class FeatureDisclaimerTest {
     fun onboardingRegionDisclaimerPrecedesPicker() {
         ActivityScenario.launch(OnboardingActivity::class.java).use {
             onView(withId(R.id.btnNext)).perform(click())
-            onView(withId(R.id.btnAddRegion)).perform(click())
+            onView(allOf(withId(R.id.btnAddRegion), isDisplayed())).perform(click())
             onView(withText(R.string.regional_holiday_data_disclaimer_message))
                 .check(matches(isDisplayed()))
             onView(withId(R.id.spinnerCountry)).check(doesNotExist())

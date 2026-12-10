@@ -29,6 +29,7 @@ object TestUtils {
 
         // 2. Delete data directories
         context.cacheDir.deleteRecursively()
+        context.cacheDir.mkdirs()
         context.externalCacheDir?.deleteRecursively()
         context.filesDir.deleteRecursively()
 
@@ -43,6 +44,7 @@ object TestUtils {
         }
 
         forceOnboardingCompleted()
+        SettingsRepository(context).disclaimerAccepted = true
     }
 
     fun launchApp(device: UiDevice) {
