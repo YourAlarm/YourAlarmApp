@@ -60,6 +60,9 @@ jobs:
         if: always()
         run: rm -f /tmp/release.jks
 
+      - name: Rename release APK
+        run: cp app/build/outputs/apk/release/app-release.apk app/build/outputs/apk/release/your-alarm.apk
+
       - name: Upload APK to release
         uses: softprops/action-gh-release@v3
         if: github.event_name == 'release'
