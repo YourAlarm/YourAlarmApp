@@ -134,6 +134,7 @@ class AlarmSchedulingTest {
         onView(withText(R.string.regions)).perform(click())
         device.waitForIdle()
         onView(withId(R.id.btnAddLocation)).perform(click())
+        onView(withText(R.string.disclaimer_accept)).perform(click())
         device.waitForIdle()
 
         // Select Germany

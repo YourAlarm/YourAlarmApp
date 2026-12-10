@@ -22,7 +22,6 @@ import app.youralarm.data.HolidayCountryOption
 import app.youralarm.data.HolidayRegionOption
 import app.youralarm.data.HolidayRepository
 import app.youralarm.data.HolidayType
-import app.youralarm.data.SettingsRepository
 import app.youralarm.databinding.ActivityRegionsBinding
 import app.youralarm.databinding.DialogAddLocationBinding
 import app.youralarm.ui.LocationAdapter
@@ -44,7 +43,6 @@ class RegionsActivity : AppCompatActivity() {
     private val db by lazy { AppDatabase.getInstance(this) }
     private val holidayRepository by lazy { HolidayRepository(this) }
     private val scheduler by lazy { AlarmScheduler(this) }
-    private val settings by lazy { SettingsRepository(this) }
     private lateinit var locationAdapter: LocationAdapter
 
     private var currentLocations = emptyList<ConfiguredLocation>()
@@ -78,8 +76,12 @@ class RegionsActivity : AppCompatActivity() {
 
         setupLocationList()
 
-        binding.btnAddLocation.setOnClickListener { showAddLocationDialog() }
-        binding.btnRefreshData.setOnClickListener { refreshRegionData() }
+        binding.btnAddLocation.setOnClickListener {
+            withRegionalHolidayDisclaimer { showAddLocationDialog() }
+        }
+        binding.btnRefreshData.setOnClickListener {
+            withRegionalHolidayDisclaimer { refreshRegionData() }
+        }
     }
 
     private fun setupLocationList() {
@@ -297,25 +299,10 @@ class RegionsActivity : AppCompatActivity() {
                     Toast.LENGTH_SHORT
                 ).show()
             } else {
-                val addLocation = {
-                    lifecycleScope.launch {
-                        db.alarmDao().insertLocation(newLocation)
-                        syncGlobalSettingsAndReschedule()
-                        dialog.dismiss()
-                    }
-                }
-                if (settings.regionalHolidayDataDisclaimerAccepted) {
-                    addLocation()
-                } else {
-                    MaterialAlertDialogBuilder(this@RegionsActivity)
-                        .setTitle(R.string.disclaimer_title)
-                        .setMessage(R.string.regional_holiday_data_disclaimer_message)
-                        .setNegativeButton(R.string.disclaimer_reject, null)
-                        .setPositiveButton(R.string.disclaimer_accept) { _, _ ->
-                            settings.regionalHolidayDataDisclaimerAccepted = true
-                            addLocation()
-                        }
-                        .show()
+                lifecycleScope.launch {
+                    db.alarmDao().insertLocation(newLocation)
+                    syncGlobalSettingsAndReschedule()
+                    dialog.dismiss()
                 }
             }
         }

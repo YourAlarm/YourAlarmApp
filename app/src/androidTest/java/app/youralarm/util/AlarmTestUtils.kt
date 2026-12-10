@@ -23,6 +23,7 @@ import androidx.test.uiautomator.UiDevice
 import androidx.test.uiautomator.UiSelector
 import app.youralarm.R
 import app.youralarm.data.Alarm
+import app.youralarm.data.SettingsRepository
 import app.youralarm.model.AlarmTestModel
 import org.hamcrest.Matcher
 
@@ -262,6 +263,12 @@ object AlarmTestUtils {
         if (model.soundUri != null) {
             onView(withId(R.id.btnPickAudio)).perform(scrollTo(), click())
             onView(withId(R.id.btnSetSoundUrlDialog)).perform(click())
+            if (!SettingsRepository(
+                    InstrumentationRegistry.getInstrumentation().targetContext
+                ).onlineAudioDisclaimerAccepted
+            ) {
+                onView(withText(R.string.disclaimer_accept)).perform(click())
+            }
             onView(withHint(R.string.sound_url_hint)).perform(replaceText(model.soundUri!!), closeSoftKeyboard())
             onView(withText(android.R.string.ok)).perform(click())
             
