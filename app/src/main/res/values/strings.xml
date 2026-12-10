@@ -5,6 +5,9 @@
     <string name="disclaimer_message">This app is free, open-source software built with AI. Use it at your own risk. The developers are not liable for missed alarms.</string>
     <string name="disclaimer_reject">Reject</string>
     <string name="disclaimer_accept">Accept</string>
+    <string name="regional_holiday_data_disclaimer_message">Regional holiday data is fetched from third-party sources. Its accuracy is not guaranteed, and the developers are not liable for errors or omissions in the data.</string>
+    <string name="webhook_disclaimer_message">The developers are not liable for whether configured webhooks are called correctly.</string>
+    <string name="online_audio_disclaimer_message">Online audio sources may be unavailable when your alarm rings. The developers are not liable for missed alarms or third-party content.</string>
     <string name="alarms_title">Alarms</string>
     <string name="add_alarm">Add alarm</string>
     <string name="one_time_alarm">One-time alarm</string>

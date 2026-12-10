@@ -99,4 +99,16 @@ class SettingsRepository(context: Context) {
     var disclaimerAccepted: Boolean
         get() = prefs.getBoolean("disclaimer_accepted", false)
         set(value) = prefs.edit { putBoolean("disclaimer_accepted", value) }
+
+    var regionalHolidayDataDisclaimerAccepted: Boolean
+        get() = prefs.getBoolean("regional_holiday_data_disclaimer_accepted", false)
+        set(value) = prefs.edit { putBoolean("regional_holiday_data_disclaimer_accepted", value) }
+
+    var webhookDisclaimerAccepted: Boolean
+        get() = prefs.getBoolean("webhook_disclaimer_accepted", false)
+        set(value) = prefs.edit { putBoolean("webhook_disclaimer_accepted", value) }
+
+    var onlineAudioDisclaimerAccepted: Boolean
+        get() = prefs.getBoolean("online_audio_disclaimer_accepted", false)
+        set(value) = prefs.edit { putBoolean("online_audio_disclaimer_accepted", value) }
 }

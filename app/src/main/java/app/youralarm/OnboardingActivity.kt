@@ -213,7 +213,7 @@ class OnboardingActivity : AppCompatActivity() {
                 holder.binding.recyclerRegions.layoutManager = LinearLayoutManager(holder.itemView.context)
                 holder.binding.recyclerRegions.adapter = locationAdapter
                 holder.binding.btnAddRegion.setOnClickListener {
-                    showAddLocationDialog()
+                    withRegionalHolidayDisclaimer { showAddLocationDialog() }
                 }
             }
         }

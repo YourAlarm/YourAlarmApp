@@ -76,8 +76,12 @@ class RegionsActivity : AppCompatActivity() {
 
         setupLocationList()
 
-        binding.btnAddLocation.setOnClickListener { showAddLocationDialog() }
-        binding.btnRefreshData.setOnClickListener { refreshRegionData() }
+        binding.btnAddLocation.setOnClickListener {
+            withRegionalHolidayDisclaimer { showAddLocationDialog() }
+        }
+        binding.btnRefreshData.setOnClickListener {
+            withRegionalHolidayDisclaimer { refreshRegionData() }
+        }
     }
 
     private fun setupLocationList() {

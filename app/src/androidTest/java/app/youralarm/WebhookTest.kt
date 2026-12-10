@@ -61,6 +61,7 @@ device.wait(Until.hasObject(By.pkg("app.youralarm")), 5000)
         device.waitForIdle()
 
         onView(withId(R.id.btnAddWebhook)).perform(click())
+        onView(withText(R.string.disclaimer_accept)).perform(click())
         device.waitForIdle()
 
         onView(withId(R.id.editWebhookName)).perform(replaceText(TEST_WEBHOOK), closeSoftKeyboard())

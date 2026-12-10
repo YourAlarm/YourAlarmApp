@@ -53,14 +53,18 @@ class WebhooksActivity : AppCompatActivity() {
         }
 
         setupWebhookList()
-        binding.btnAddWebhook.setOnClickListener { showEditWebhookDialog() }
+        binding.btnAddWebhook.setOnClickListener {
+            withWebhookDisclaimer { showEditWebhookDialog() }
+        }
     }
 
     private fun setupWebhookList() {
         webhookAdapter = WebhookAdapter(
             onTest = {
-                Toast.makeText(this, R.string.testing_webhook, Toast.LENGTH_SHORT).show()
-                WebhookWorker.triggerWebhooks(this, it.id.toString())
+                withWebhookDisclaimer {
+                    Toast.makeText(this, R.string.testing_webhook, Toast.LENGTH_SHORT).show()
+                    WebhookWorker.triggerWebhooks(this, it.id.toString())
+                }
             },
             onEdit = { showEditWebhookDialog(it) },
             onDelete = { confirmDeleteWebhook(it) }
