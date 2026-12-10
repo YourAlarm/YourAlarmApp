@@ -5,6 +5,9 @@
     <string name="disclaimer_message">Diese App ist kostenlose Open-Source-Software, die mit KI erstellt wurde. Die Nutzung erfolgt auf eigene Gefahr. Die Entwickler haften nicht für verpasste Wecker.</string>
     <string name="disclaimer_reject">Ablehnen</string>
     <string name="disclaimer_accept">Akzeptieren</string>
+    <string name="regional_holiday_data_disclaimer_message">Regionale Feiertagsdaten stammen aus Drittquellen. Ihre Richtigkeit wird nicht garantiert, und die Entwickler haften nicht für Fehler oder Auslassungen in den Daten.</string>
+    <string name="webhook_disclaimer_message">Die Entwickler haften nicht dafür, dass konfigurierte Webhooks korrekt aufgerufen werden.</string>
+    <string name="online_audio_disclaimer_message">Online-Audioquellen sind möglicherweise nicht verfügbar, wenn der Wecker klingelt. Die Entwickler haften weder für verpasste Wecker noch für Inhalte Dritter.</string>
     <string name="alarms_title">Wecker</string>
     <string name="add_alarm">Wecker hinzufügen</string>
     <string name="one_time_alarm">Einmaliger Wecker</string>

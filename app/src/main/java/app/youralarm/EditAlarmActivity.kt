@@ -1436,6 +1436,23 @@ class EditAlarmActivity : AppCompatActivity() {
             .show()
     }
 
+    private fun showOnlineAudioDisclaimer(onAccepted: () -> Unit) {
+        if (settings.onlineAudioDisclaimerAccepted) {
+            onAccepted()
+            return
+        }
+
+        MaterialAlertDialogBuilder(this)
+            .setTitle(R.string.disclaimer_title)
+            .setMessage(R.string.online_audio_disclaimer_message)
+            .setNegativeButton(R.string.disclaimer_reject, null)
+            .setPositiveButton(R.string.disclaimer_accept) { _, _ ->
+                settings.onlineAudioDisclaimerAccepted = true
+                onAccepted()
+            }
+            .show()
+    }
+
     private fun showAudioPickerDialog() {
         val db = DialogPickAudioBinding.inflate(layoutInflater)
         currentDialogBinding = db
@@ -1487,11 +1504,13 @@ class EditAlarmActivity : AppCompatActivity() {
         }
 
         db.btnSetSoundUrlDialog.setOnClickListener {
-            showSoundUrlDialog(dialogTempSoundUri) { url ->
-                dialogTempSoundUri = url
-                isPreviewPlaying = true
-                startPreview(dialogTempSoundUri, dialogTempVolume)
-                updateAudioDialogUi()
+            showOnlineAudioDisclaimer {
+                showSoundUrlDialog(dialogTempSoundUri) { url ->
+                    dialogTempSoundUri = url
+                    isPreviewPlaying = true
+                    startPreview(dialogTempSoundUri, dialogTempVolume)
+                    updateAudioDialogUi()
+                }
             }
         }
 

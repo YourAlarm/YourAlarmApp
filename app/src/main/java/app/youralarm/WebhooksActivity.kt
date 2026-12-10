@@ -21,6 +21,7 @@ import androidx.recyclerview.widget.ListAdapter
 import androidx.recyclerview.widget.RecyclerView
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import app.youralarm.data.AppDatabase
+import app.youralarm.data.SettingsRepository
 import app.youralarm.data.Webhook
 import app.youralarm.databinding.ActivityWebhooksBinding
 import app.youralarm.databinding.DialogEditWebhookBinding
@@ -31,6 +32,7 @@ class WebhooksActivity : AppCompatActivity() {
 
     private lateinit var binding: ActivityWebhooksBinding
     private val db by lazy { AppDatabase.getInstance(this) }
+    private val settings by lazy { SettingsRepository(this) }
     private lateinit var webhookAdapter: WebhookAdapter
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -181,14 +183,29 @@ class WebhooksActivity : AppCompatActivity() {
                 password = password
             )
 
-            lifecycleScope.launch {
-                if (isEdit) {
-                    db.webhookDao().updateWebhook(newWebhook)
-                } else {
-                    db.webhookDao().insertWebhook(newWebhook)
+            val saveWebhook = {
+                lifecycleScope.launch {
+                    if (isEdit) {
+                        db.webhookDao().updateWebhook(newWebhook)
+                    } else {
+                        db.webhookDao().insertWebhook(newWebhook)
+                    }
                 }
+                dialog.dismiss()
             }
-            dialog.dismiss()
+            if (isEdit || settings.webhookDisclaimerAccepted) {
+                saveWebhook()
+            } else {
+                MaterialAlertDialogBuilder(this)
+                    .setTitle(R.string.disclaimer_title)
+                    .setMessage(R.string.webhook_disclaimer_message)
+                    .setNegativeButton(R.string.disclaimer_reject, null)
+                    .setPositiveButton(R.string.disclaimer_accept) { _, _ ->
+                        settings.webhookDisclaimerAccepted = true
+                        saveWebhook()
+                    }
+                    .show()
+            }
         }
     }
 
