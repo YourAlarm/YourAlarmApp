@@ -5,8 +5,10 @@ import android.net.Uri
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import app.youralarm.data.BackupManager
+import app.youralarm.data.AppDatabase
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNotSame
 import org.junit.Assert.assertTrue
 import org.junit.Before
 import org.junit.Rule
@@ -106,10 +108,19 @@ class BackupManagerTest {
         val zipFile = tempFolder.newFile("valid_backup.zip")
         val uri = Uri.fromFile(zipFile)
 
+        val beforeExport = AppDatabase.getInstance(context)
         val exportSuccess = backupManager.exportBackup(uri)
         assertTrue(exportSuccess)
 
+        val afterExport = AppDatabase.getInstance(context)
+        assertNotSame(beforeExport, afterExport)
+        afterExport.alarmDao().getAllAlarmsList()
+
         val result = backupManager.importBackup(uri)
         assertTrue(result is BackupManager.ImportResult.Success)
+
+        val afterImport = AppDatabase.getInstance(context)
+        assertNotSame(afterExport, afterImport)
+        afterImport.alarmDao().getAllAlarmsList()
     }
 }
