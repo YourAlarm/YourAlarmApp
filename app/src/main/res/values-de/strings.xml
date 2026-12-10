@@ -2,7 +2,7 @@
 <resources>
     <string name="app_name">Dein Wecker</string>
     <string name="disclaimer_title">Haftungsausschluss</string>
-    <string name="disclaimer_message">Diese App ist kostenlose Open-Source-Software, die mit KI erstellt wurde. Die Nutzung erfolgt auf eigene Gefahr. Die Entwickler haften nicht für verpasste Weckrufe.</string>
+    <string name="disclaimer_message">Diese App ist kostenlose Open-Source-Software, die mit KI erstellt wurde. Die Nutzung erfolgt auf eigene Gefahr. Die Entwickler haften nicht für verpasste Wecker.</string>
     <string name="disclaimer_reject">Ablehnen</string>
     <string name="disclaimer_accept">Akzeptieren</string>
     <string name="alarms_title">Wecker</string>
