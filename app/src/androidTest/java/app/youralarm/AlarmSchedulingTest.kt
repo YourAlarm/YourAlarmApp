@@ -157,7 +157,10 @@ class AlarmSchedulingTest {
 
         device.waitForIdle()
         onView(withText(R.string.add_location)).perform(click())
-        device.waitForIdle()
+        assertTrue(
+            "Location dialog should close after the location is saved",
+            device.wait(Until.gone(By.res("app.youralarm", "spinnerCountry")), 60_000)
+        )
         onView(withContentDescription("Navigate up")).perform(click())
 
         // 2. Create alarm with holiday skipping

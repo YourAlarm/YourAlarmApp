@@ -61,7 +61,7 @@ class BackupManager(private val context: Context) {
             val db = AppDatabase.getInstance(context)
             val dbVersion = db.openHelper.readableDatabase.version
             // 1. Close database to flush to disk
-            db.close()
+            AppDatabase.destroyInstance()
 
             context.contentResolver.openOutputStream(uri)?.use { outputStream ->
                 ZipOutputStream(outputStream).use { zipOut ->
@@ -243,7 +243,7 @@ class BackupManager(private val context: Context) {
             }
 
             // 1. Close database
-            AppDatabase.getInstance(context).close()
+            AppDatabase.destroyInstance()
 
             var extractedFileCount = 0
             context.contentResolver.openInputStream(uri)?.use { inputStream ->
