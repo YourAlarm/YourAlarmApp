@@ -1,3 +1,7 @@
+# Disclaimer
+
+This app is free, open-source software built with AI. Use it at your own risk. The developers are not liable for missed alarms.
+
 # Your Alarm
 
 A smart, powerful, and highly customizable alarm application for Android that adapts to your life, ensures you wake up, and integrates with your smart home.

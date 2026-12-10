@@ -172,6 +172,26 @@ class MainActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         AppLogger.i(TAG, "onCreate")
 
+        if (!settings.disclaimerAccepted) {
+            MaterialAlertDialogBuilder(this)
+                .setTitle(R.string.disclaimer_title)
+                .setMessage(R.string.disclaimer_message)
+                .setCancelable(false)
+                .setNegativeButton(R.string.disclaimer_reject) { _, _ ->
+                    finishAndRemoveTask()
+                }
+                .setPositiveButton(R.string.disclaimer_accept) { _, _ ->
+                    settings.disclaimerAccepted = true
+                    continueStartup(savedInstanceState)
+                }
+                .show()
+            return
+        }
+
+        continueStartup(savedInstanceState)
+    }
+
+    private fun continueStartup(savedInstanceState: Bundle?) {
         if (!settings.onboardingCompleted) {
             startActivity(Intent(this, OnboardingActivity::class.java))
             finish()
