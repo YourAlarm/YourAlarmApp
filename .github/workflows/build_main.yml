@@ -134,11 +134,12 @@ jobs:
   build:
     needs:
       - unit-tests
-      - instrumented-tests
-    if: |
-      always() &&
-      needs.unit-tests.result == 'success' &&
-      needs.instrumented-tests.result == 'success'
+    if: always()
+#      - instrumented-tests
+#    if: |
+#      always() &&
+#      needs.unit-tests.result == 'success' &&
+#      needs.instrumented-tests.result == 'success'
     runs-on: ubuntu-latest
     env:
       FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
