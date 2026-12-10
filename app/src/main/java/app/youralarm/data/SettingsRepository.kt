@@ -95,4 +95,8 @@ class SettingsRepository(context: Context) {
     var onboardingCompleted: Boolean
         get() = prefs.getBoolean("onboarding_completed", false)
         set(value) = prefs.edit { putBoolean("onboarding_completed", value) }
+
+    var disclaimerAccepted: Boolean
+        get() = prefs.getBoolean("disclaimer_accepted", false)
+        set(value) = prefs.edit { putBoolean("disclaimer_accepted", value) }
 }

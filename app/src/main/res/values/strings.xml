@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Your Alarm</string>
+    <string name="disclaimer_title">Disclaimer</string>
+    <string name="disclaimer_message">This app is free, open-source software built with AI. Use it at your own risk. The developers are not liable for missed alarms.</string>
+    <string name="disclaimer_reject">Reject</string>
+    <string name="disclaimer_accept">Accept</string>
     <string name="alarms_title">Alarms</string>
     <string name="add_alarm">Add alarm</string>
     <string name="one_time_alarm">One-time alarm</string>
