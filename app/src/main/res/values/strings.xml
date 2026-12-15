@@ -166,7 +166,7 @@
     <string name="log_share_subject">Your Alarm log</string>
     <string name="notification_permission_required">Notification permission is required for alarms</string>
     <string name="exact_alarm_permission_warning_title">Exact alarm permission missing</string>
-    <string name="exact_alarm_permission_warning_message">The app requires permission to schedule exact alarms so your alarms can ring reliably on time. Please grant the exact alarm permission in System Settings.</string>
+    <string name="exact_alarm_permission_warning_message">The app cannot schedule exact alarms, so alarms may not ring reliably on time. Check your device and app settings.</string>
     <string name="grant_permission">Grant permission</string>
     <string name="unsaved_changes_title">Unsaved changes</string>
     <string name="unsaved_changes_message">Apply changes before leaving?</string>

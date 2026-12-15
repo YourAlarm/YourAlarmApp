@@ -62,11 +62,10 @@ object TestUtils {
 
         val packageName = context.packageName
         try {
-            device.executeShellCommand("appops set $packageName SCHEDULE_EXACT_ALARM allow")
             device.executeShellCommand("pm grant $packageName android.permission.POST_NOTIFICATIONS")
-            Log.d(TAG, "Granted alarm and notification permissions via adb")
+            Log.d(TAG, "Granted notification permission via adb")
         } catch (e: Exception) {
-            Log.e(TAG, "Failed to grant alarm/notification permissions via adb", e)
+            Log.e(TAG, "Failed to grant notification permission via adb", e)
         }
 
         Log.d(TAG, "Launching app")

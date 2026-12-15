@@ -52,6 +52,7 @@ Stop the habit of "sleep-snoozing." Require a challenge to be completed before t
 *   **Background Tasks**: [WorkManager](https://developer.android.com/topic/libraries/architecture/workmanager) for reliable webhook delivery.
 *   **UI Architecture**: ViewModel, LiveData, and ViewBinding.
 *   **Requirements**: Android 14+ (API level 34 or higher).
+*   **Exact alarms**: The app uses the automatically granted `USE_EXACT_ALARM` permission to schedule alarms reliably. Distribution through Google Play is subject to its exact-alarm permission policy.
 
 ---
 
