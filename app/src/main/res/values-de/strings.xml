@@ -166,7 +166,7 @@
     <string name="log_share_subject">Dein Wecker Protokoll</string>
     <string name="notification_permission_required">Benachrichtigungsberechtigung ist für Wecker erforderlich</string>
     <string name="exact_alarm_permission_warning_title">Berechtigung für genaue Wecker fehlt</string>
-    <string name="exact_alarm_permission_warning_message">Die App benötigt die Berechtigung zum Einstellen genauer Wecker, damit deine Wecker pünktlich klingeln. Bitte erteile die Berechtigung in den Systemeinstellungen.</string>
+    <string name="exact_alarm_permission_warning_message">Die App kann keine genauen Wecker einstellen, daher klingeln Wecker möglicherweise nicht zuverlässig pünktlich. Prüfe deine Geräte- und App-Einstellungen.</string>
     <string name="grant_permission">Berechtigung erteilen</string>
     <string name="unsaved_changes_title">Ungespeicherte Änderungen</string>
     <string name="unsaved_changes_message">Änderungen vor dem Verlassen übernehmen?</string>
