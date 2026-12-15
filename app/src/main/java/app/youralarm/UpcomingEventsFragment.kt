@@ -77,7 +77,7 @@ class UpcomingEventsFragment : Fragment() {
         handleAutoOpenTimePicker()
     }
 
-    private fun handleAutoOpenTimePicker() {
+    fun handleAutoOpenTimePicker() {
         val intent = activity?.intent ?: return
         val alarmId = intent.getLongExtra(PreAlarmReceiver.EXTRA_AUTO_OPEN_TIME_PICKER_ALARM_ID, -1L)
         val dateStr = intent.getStringExtra(PreAlarmReceiver.EXTRA_AUTO_OPEN_TIME_PICKER_DATE)

@@ -229,6 +229,12 @@ class MainActivity : AppCompatActivity() {
     private fun handleIntent(intent: Intent?) {
         if (intent?.getStringExtra(EXTRA_SELECT_TAB) == TAB_UPCOMING) {
             binding.viewPager.currentItem = 1
+            // An already-created fragment won't run onViewCreated again
+            binding.viewPager.post {
+                (supportFragmentManager.findFragmentByTag("f1") as? UpcomingEventsFragment)
+                    ?.takeIf { it.view != null }
+                    ?.handleAutoOpenTimePicker()
+            }
         }
     }
 
